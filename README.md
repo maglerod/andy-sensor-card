@@ -1,4 +1,15 @@
 # Andy Sensor Card - v1.0.8.5
+
+## Project status — no longer actively maintained
+
+AI is changing the way we build and customize Home Assistant. As AI-assisted development becomes more accessible, creating dashboards and cards tailored to individual homes is becoming a more natural part of the experience.
+
+In this evolving landscape, I’ve decided to bring active maintenance of the Andy cards to a close. These projects will remain available for anyone to use, learn from, and build upon.
+
+Thank you to everyone who has used these cards, shared ideas, and contributed along the way.
+
+**This project is no longer actively maintained. No further updates or support are planned, and compatibility with future Home Assistant versions is not guaranteed.**
+
 A **highly configurable** Home Assistant Lovelace card that renders **advanced SVG symbols with animations** (garage doors, blinds, tanks, batteries, gates, fan/heatpump, images…) and lets you place (drag & drop) **badges anywhere** - with actions, images and sliders and much more.
 
 > Built for dashboards where “a simple icon + value” isn’t enough.
@@ -79,7 +90,6 @@ Use variables in labels, interval matched text, and badge labels:
 - [Changelog](CHANGELOG.md)
 - [Examples with Copy & paste YAML](EXAMPLES.md)
 - [Illustration Images - Check it out](ILLUSTRATION_IMAGES.md)
-- [Support me :) ](#support)
 
 
 ## Installation
@@ -146,13 +156,3 @@ entity: sensor.my_battery
 symbol: battery_liquid
 ```
 
-
-## Support
-
-I’m a Home Automation enthusiast who spends way too many late nights building custom cards, dashboards and small tools for Home Assistant.
-I love creating clean, useful UI components and sharing them for free with the community, and I try to help others whenever I can with ideas, code and support.
-If you enjoy my work or use any of my cards in your setup, your support means a lot and helps me keep experimenting, improving and maintaining everything.
-
-<a href="https://www.buymeacoffee.com/AndyBonde" target="_blank">
-  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="160">
-</a>
